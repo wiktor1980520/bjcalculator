@@ -70,6 +70,12 @@ export default function App() {
               onChange={(v) => update("purchaseAmount", v)}
               hint="进货成本"
             />
+            <div className="flex items-start gap-2 border border-vermilion/30 bg-vermilion-tint/40 px-3 py-2.5">
+              <span className="mt-0.5 text-vermilion">⚠</span>
+              <p className="text-xs leading-relaxed text-vermilion-dark">
+                采购发票的税率需要与销售发票税率一致！
+              </p>
+            </div>
           </div>
 
           {/* 分隔线 */}
